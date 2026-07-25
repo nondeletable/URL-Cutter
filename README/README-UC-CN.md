@@ -3,6 +3,13 @@
     <img src="promo/url_cut_icon.webp" alt="Logo" width="100" height="100">
   </a>
 <h2>URL Cutter</h2>
+  <p>
+    <a href="../LICENSE"><img src="https://img.shields.io/badge/License-MIT-EB244E.svg" alt="License: MIT"></a>
+    <a href="https://github.com/nondeletable/URL-Cutter/releases"><img src="https://img.shields.io/github/v/release/nondeletable/URL-Cutter?color=EB244E" alt="Latest release"></a>
+    <img src="https://img.shields.io/badge/Python-3.10%2B-EB244E.svg" alt="Python 3.10+">
+    <img src="https://img.shields.io/badge/Platform-Windows-EB244E.svg" alt="Platform: Windows">
+    <img src="https://img.shields.io/badge/Built%20with-Flet-EB244E.svg" alt="Built with Flet">
+  </p>
 <p>一款轻量级桌面应用，用于缩短长链接并进行高效管理——支持历史记录、搜索和快速复制。</p>
   <p>
 	<a href="https://github.com/nondeletable/URL-Cutter/tree/master/README/README-UC-EN.md">English </a> |
@@ -69,13 +76,13 @@
 
 ## 💾 技术栈
 
-- Python 3.13
+- Python 3.10+（基于 3.13 构建）
 - Flet (UI)
 - pyshorteners (TinyURL)
 - SQLAlchemy + Alembic（历史记录存储与迁移）
 - pytest + coverage（测试）
 - ruff, black, pre-commit（代码质量）
-- PyInstaller（Windows 构建）
+- flet pack（Windows 构建）
 &nbsp;
 &nbsp;
 
@@ -84,6 +91,14 @@
 - 测试覆盖率：**90%**
 - 发布版本：**3**（总版本数：**7**）
 - Windows 构建体积：约 **87 MB**
+&nbsp;
+&nbsp;
+
+## 📄 许可证
+
+本项目采用 MIT 许可证 - 详见 [LICENSE](../LICENSE) 文件。
+
+© 2025-2026 nondeletable.
 &nbsp;
 &nbsp;
 
