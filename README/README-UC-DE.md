@@ -3,6 +3,13 @@
     <img src="promo/url_cut_icon.webp" alt="Logo" width="100" height="100">
   </a>
 <h2>URL Cutter</h2>
+  <p>
+    <a href="../LICENSE"><img src="https://img.shields.io/badge/License-MIT-EB244E.svg" alt="License: MIT"></a>
+    <a href="https://github.com/nondeletable/URL-Cutter/releases"><img src="https://img.shields.io/github/v/release/nondeletable/URL-Cutter?color=EB244E" alt="Latest release"></a>
+    <img src="https://img.shields.io/badge/Python-3.10%2B-EB244E.svg" alt="Python 3.10+">
+    <img src="https://img.shields.io/badge/Platform-Windows-EB244E.svg" alt="Platform: Windows">
+    <img src="https://img.shields.io/badge/Built%20with-Flet-EB244E.svg" alt="Built with Flet">
+  </p>
 <p>Eine schlanke Desktop-App zum Kürzen langer Links und zum übersichtlichen Verwalten – mit Verlauf, Suche und schneller Kopierfunktion.</p>
   <p>
 	<a href="https://github.com/nondeletable/URL-Cutter/tree/master/README/README-UC-EN.md">English </a> |
@@ -69,13 +76,13 @@
 
 ## 💾 Technologien
 
-- Python 3.13
+- Python 3.10+ (gebaut auf 3.13)
 - Flet (UI)
 - pyshorteners (TinyURL)
 - SQLAlchemy + Alembic (Verlaufsspeicherung & Migrationen)
 - pytest + coverage (Tests)
 - ruff, black, pre-commit (Code-Qualität)
-- PyInstaller (Windows-Builds)
+- flet pack (Windows-Builds)
 &nbsp;
 &nbsp;
 
@@ -84,6 +91,14 @@
 - Testabdeckung: **90%**
 - Releases: **3** (Gesamtversionen: **7**)
 - Größe des Windows-Builds: ~**87 MB**
+&nbsp;
+&nbsp;
+
+## 📄 Lizenz
+
+Dieses Projekt steht unter der MIT-Lizenz - Details in der Datei [LICENSE](../LICENSE).
+
+© 2025-2026 nondeletable.
 &nbsp;
 &nbsp;
 

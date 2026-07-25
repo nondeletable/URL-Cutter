@@ -4,17 +4,24 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "urlcutter"
-version = "0.1.0"
-description = "Tiny URL shortener app with history"
+version = "1.2.6"
+description = "Tiny URL shortener desktop app with searchable history"
 requires-python = ">=3.10"
+license = { file = "LICENSE" }
 dependencies = [
-  "SQLAlchemy>=2.0",
-  "alembic>=1.13",
-  # опционально, если хочешь фиксировать и эти рантайм-зависимости:
-  # "flet>=0.20",
-  # "validators>=0.20",
-  # "pyperclip>=1.8"
+  "flet~=0.28.3",
+  "pyshorteners~=1.0.1",
+  "validators~=0.35.0",
+  "pyperclip~=1.9.0",
+  "requests~=2.32.0",
+  "SQLAlchemy~=2.0",
+  "alembic>=1.12,<2.0",
 ]
+
+[project.urls]
+Homepage = "https://github.com/nondeletable/URL-Cutter"
+Repository = "https://github.com/nondeletable/URL-Cutter"
+Issues = "https://github.com/nondeletable/URL-Cutter/issues"
 
 [tool.setuptools.packages.find]
 where = ["."]
@@ -48,6 +55,6 @@ known-first-party = ["urlcutter"]
 urlcutter = ["assets/**/*"]
 
 [tool.bumpversion]
-current_version = "0.1.0"
+current_version = "1.2.6"
 commit = true
 tag = true

@@ -3,6 +3,13 @@
     <img src="promo/url_cut_icon.webp" alt="Logo" width="100" height="100">
   </a>
 <h2>URL Cutter</h2>
+  <p>
+    <a href="../LICENSE"><img src="https://img.shields.io/badge/License-MIT-EB244E.svg" alt="License: MIT"></a>
+    <a href="https://github.com/nondeletable/URL-Cutter/releases"><img src="https://img.shields.io/github/v/release/nondeletable/URL-Cutter?color=EB244E" alt="Latest release"></a>
+    <img src="https://img.shields.io/badge/Python-3.10%2B-EB244E.svg" alt="Python 3.10+">
+    <img src="https://img.shields.io/badge/Platform-Windows-EB244E.svg" alt="Platform: Windows">
+    <img src="https://img.shields.io/badge/Built%20with-Flet-EB244E.svg" alt="Built with Flet">
+  </p>
 <p>Ứng dụng desktop gọn nhẹ giúp rút gọn các liên kết dài và quản lý chúng một cách gọn gàng - với lịch sử, tìm kiếm và sao chép nhanh.</p>
   <p>
 	<a href="https://github.com/nondeletable/URL-Cutter/tree/master/README/README-UC-EN.md">English </a> |
@@ -69,13 +76,13 @@
 
 ## 💾 Công nghệ
 
-- Python 3.13
+- Python 3.10+ (build trên 3.13)
 - Flet (UI)
 - pyshorteners (TinyURL)
 - SQLAlchemy + Alembic (lưu trữ lịch sử & migration)
 - pytest + coverage (kiểm thử)
 - ruff, black, pre-commit (chất lượng mã)
-- PyInstaller (bản build cho Windows)
+- flet pack (bản build cho Windows)
 &nbsp;
 &nbsp;
 
@@ -84,6 +91,14 @@
 - Độ bao phủ kiểm thử: **90%**
 - Bản phát hành: **3** (tổng số phiên bản: **7**)
 - Dung lượng bản build Windows: ~**87 MB**
+&nbsp;
+&nbsp;
+
+## 📄 Giấy phép
+
+Dự án này được cấp phép theo Giấy phép MIT - xem chi tiết trong tệp [LICENSE](../LICENSE).
+
+© 2025-2026 nondeletable.
 &nbsp;
 &nbsp;
 
